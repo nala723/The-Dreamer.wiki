@@ -1,3 +1,0 @@
-- Requirements
-- Wireframe
-- UI Design
