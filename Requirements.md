@@ -13,7 +13,6 @@ Bare minimum requirements
    + 해쉬태그로 검색
 + 꿈 그림 페이지
    + **꿈을 그림으로 기록(그림판) - canvas API** **(핵심 feature)**
-+ 운세 페이지(별자리 운세)- 네이버 검색 API 이용
 + 로딩 화면
 + 에러 페이지
 + 반응형 구현
