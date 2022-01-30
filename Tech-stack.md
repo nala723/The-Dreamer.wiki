@@ -1,11 +1,49 @@
-<img src="https://i.ibb.co/0J4tyH1/Untitled-Diagram-drawio-2.png" width="700" height="800"> 
+<img src="https://i.ibb.co/q1S6DP8/Untitled-Diagram-drawio-1.png" width="700" height="800"> 
 
 ## Front End
 
+Html
 
+React
+
+Typescript
+
+Redux(Redux-persist)
+
+Styled-component
+
+Green sock
+
+Canvas API
 
 ## Back End
 
+Node.js & Express
+
+Sequelize & MySQL
+
+JWT
+
 ## Deploy
 
+EC2
+
+S3
+
+RDS
+
+CloudFront
+
+Route 53
+
+ELB
+
 ## ETC
+
+Naver & Google Oauth
+
+Git hub
+
+Figma
+
+Prettier & Eslint
