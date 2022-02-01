@@ -77,18 +77,25 @@
 
 # 반응형
 
+**랜딩 페이지(타블릿)**
 
 ![responsive-landing](https://user-images.githubusercontent.com/70471734/151756530-154d20e8-323a-4360-aaa7-40ffa1a0e19a.gif)
 
+**랜딩 페이지(모바일)**
+
 ![responsive-landing-mobile](https://user-images.githubusercontent.com/70471734/151757788-552ab11f-c8a0-4bea-83ac-ab07d3329023.gif)
 
+**꿈 알아보기(타블릿-모바일)**
 
 ![responsive-search-dream](https://user-images.githubusercontent.com/70471734/151758447-c2457cd8-3d80-456c-91fe-0877dea954d7.gif)
 
+**꿈 그리기(타블릿)**
+
 ![responsive-picture](https://user-images.githubusercontent.com/70471734/151761301-40de3f6d-dd1b-4db0-8ec3-bd0923dd122b.gif)
+
+**꿈 그리기(모바일)**
+
 ![responsive-picture-mobile](https://user-images.githubusercontent.com/70471734/151761298-6f44722a-c1be-448f-aaa6-134270a283b7.gif)
-
-
 
 
 # light / dark 모드 토글
