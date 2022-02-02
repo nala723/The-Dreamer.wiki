@@ -1,6 +1,6 @@
 # The-Dreamer
 
-![](https://images.unsplash.com/photo-1536893827774-411e1dc7c902?ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80)
+![](https://user-images.githubusercontent.com/70471734/151937991-0ccc6cd1-d408-454d-8d06-3198a05905f3.gif)
 
 
 *"미래는 꿈의 아름다움을 믿는 사람들에게 주어진다."*
