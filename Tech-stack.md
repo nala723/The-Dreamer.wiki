@@ -2,48 +2,48 @@
 
 ## Front End
 
-Html
++ Html & CSS & JavaScript
 
-React
++ React
 
-Typescript
++ Typescript
 
-Redux(Redux-persist)
++ Redux(Redux-persist,Redux-thunk)
 
-Styled-component
++ Styled-component
 
-Green sock
++ Green sock
 
-Canvas API
++ Canvas API
 
 ## Back End
 
-Node.js & Express
++ Node.js & Express
 
-Sequelize & MySQL
++ Sequelize & MySQL
 
-JWT
++ JWT
 
 ## Deploy
 
-EC2
++ EC2
 
-S3
++ S3
 
-RDS
++ RDS
 
-CloudFront
++ CloudFront
 
-Route 53
++ Route 53
 
-ELB
++ ELB
 
 ## ETC
 
-Naver & Google Oauth
++ Naver & Google Oauth
 
-Git hub
++ Git hub
 
-Figma
++ Figma
 
-Prettier & Eslint
++ Prettier & Eslint
